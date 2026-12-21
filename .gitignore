@@ -1,6 +1,5 @@
 /vendor/
 /.phpunit.cache/
-composer.lock
 /.deptrac.cache
 /.vite-hooks/_/
 /node_modules/
